@@ -14,6 +14,7 @@ wrapped in subtle rhythm and shadowy imagery.
    ```bash
    pip install google-generativeai
 2. Set your API key:
+    ```bash
    setx GOOGLE_API_KEY "your_api_key_here"
    ## Go to https://aistudio.google.com/api-keys > Create API Key.
 3. Run it!
@@ -25,5 +26,3 @@ wrapped in subtle rhythm and shadowy imagery.
    What's your current mood, traveler of thoughts? > melancholic  
 
 **and The Muse whispers back a poem.**
-
-MIT
